@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0875-koko-eating-bananas) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0402-remove-k-digits) |
+| [0735-asteroid-collision](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0735-asteroid-collision) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Hash Table
