@@ -1,24 +1,26 @@
 class Solution {
     public double findMaxAverage(int[] nums, int k) {
-        double maxAvg = Integer.MIN_VALUE;
-        double sum=0;
 
-        for(int i=0;i<k;i++){
+        double sum = 0;
+
+        // Calculate sum of first window
+        for(int i = 0; i < k; i++) {
             sum += nums[i];
         }
-        maxAvg = sum/k;
 
-        for(int i=k, j=0;i<nums.length;i++,j++){
-            sum -= nums[j];
+        double maxAvg = sum / k;
 
-            sum += nums[i];
+        // Slide the window
+        for(int i = k; i < nums.length; i++) {
 
-            maxAvg = Math.max(maxAvg, sum/k);
+            // Remove outgoing element and add incoming element
+            sum += nums[i] - nums[i-k];
+
+            // Update maximum average
+            maxAvg = Math.max(maxAvg, sum / k);
         }
 
         return maxAvg;
-
-
     }
 }
 
