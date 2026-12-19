@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0643-maximum-average-subarray-i](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0739-daily-temperatures) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0567-permutation-in-string) |
+| [0643-maximum-average-subarray-i](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0643-maximum-average-subarray-i) |
 ## Counting
 |  |
 | ------- |
