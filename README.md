@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0169-majority-element) |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0704-binary-search) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0567-permutation-in-string) |
 ## Counting
 |  |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0023-merge-k-sorted-lists) |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Merge Sort
 |  |
@@ -289,5 +292,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 | [0933-number-of-recent-calls](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0933-number-of-recent-calls) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sahilprajapti1706/LeetCode-Practice-Questions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
